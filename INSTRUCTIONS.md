@@ -1,4 +1,4 @@
-<h3><b>⚙️ <u>About The Config Cell</u> »</b></h3>
+<h2><b>⚙️ <u>About The Config Cell</u> »</b></h2>
 
 - `API_ID` » <i>Your Telegram API ID, Can Be Found [Here.](https://my.telegram.org/auth)</i>
 - `API_HASH` » <i>Your Telegram API HASH, Can Also Be Found [Here.](https://my.telegram.org/auth)</i>
@@ -6,7 +6,7 @@
 - `USER_ID` » <i>Your Own Telegram User ID, Can be Retrieved From [This Bot](https://t.me/username_to_id_bot)</i>
 - `DUMP_ID` » <i>Create a Channel / Group, Add Your Bot There, Then [Get The Chat ID](https://t.me/username_to_id_bot) of That Channel. Make Sure The ID Starts with -100</i>
 
-<h3><b>💢 <u>About BOT Modes</u> »</b></h3>
+<h2><b>💢 <u>About BOT Modes</u> »</b></h2>
 
 - `Leech` » Uploads Files In Telegram
 - `Mirror` » Uploads Files In your Google Drive
@@ -22,7 +22,7 @@
 - `CUSTOM_NAME` » Custom New Name of Files To Be Uploaded
 - `UNZIP_PASSWORD` » Password for Unzipping encrypted Archives
 
-<h3><b>💥 <u>Additional Tutorial</u> »</b></h3>
+<h2><b>💥 <u>Additional Tutorial</u> »</b></h2>
 
 - `Download Telegram Files` »
   
@@ -38,14 +38,11 @@
     - Use The Copied Path As The Source Link
 
 - `Upload Custom Thumbnail For Telegram Files`
-
-<br>
-  <center>
-    <img src="https://user-images.githubusercontent.com/125879861/254616858-612cdea4-2dcd-4dde-aa52-edbcd6b522dc.png" alt="Image" height=150 >
-
-  <h2>You Can Upload Custom Thumbnal Image using the file Explorer As shown Above</h2>
-  <p>Image Name and Type can be Anything !</p>
   
-  </center>
+  - ![](https://user-images.githubusercontent.com/125879861/254616858-612cdea4-2dcd-4dde-aa52-edbcd6b522dc.png)
+
+  - You Can Upload Custom Thumbnal Image using the file Explorer As shown Above
+  - Image Name and Type can be Anything !</p>
+  
 
 
