@@ -1,5 +1,3 @@
-<center><h1><b>🚨INSTRUCTIONS🚨</b></h1></center>
-
 <h3><b>⚙️ <u>About The Config Cell</u> »</b></h3>
 
 - `API_ID` » <i>Your Telegram API ID, Can Be Found [Here.](https://my.telegram.org/auth)</i>
