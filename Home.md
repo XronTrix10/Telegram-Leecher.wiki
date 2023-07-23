@@ -24,13 +24,30 @@
 - `CUSTOM_NAME` » Custom New Name of Files To Be Uploaded
 - `UNZIP_PASSWORD` » Password for Unzipping encrypted Archives
 
-<h3><b>💢 <u>Additional Points</u> »</b></h3>
-<br>
-<center>
-  <img src="https://user-images.githubusercontent.com/125879861/254616858-612cdea4-2dcd-4dde-aa52-edbcd6b522dc.png" alt="Image" height=150 >
-<br>
-  <p>You Can Upload Custom Thumbnal Image using the file Explorer As shown Above. Image Name and Type can be Anything !</p>
+<h3><b>💥 <u>Additional Tutorial</u> »</b></h3>
+
+- `Download Telegram Files` »
   
-</center>
+    - Forward The File In Your Dump Channel / Group
+    - Copy Link of The Forwarded File
+    - Use The Copied Link As Download Link
+
+- `Upload Directly From Drive ( Dir-Leech )`
+
+    - Mount Drive Using The Mount Cell
+    - Expand the Folders Using File Explorer
+    - Copy path of The Folder That You Want To upload
+    - Use The Copied Path As The Source Link
+
+- `Upload Custom Thumbnail For Telegram Files`
+
+<br>
+  <center>
+    <img src="https://user-images.githubusercontent.com/125879861/254616858-612cdea4-2dcd-4dde-aa52-edbcd6b522dc.png" alt="Image" height=150 >
+
+  <h2>You Can Upload Custom Thumbnal Image using the file Explorer As shown Above</h2>
+  <p>Image Name and Type can be Anything !</p>
+  
+  </center>
 
 
