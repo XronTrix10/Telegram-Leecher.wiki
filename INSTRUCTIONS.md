@@ -1,4 +1,18 @@
-<h2><b>⚙️ <u>About The Config Cell</u> »</b></h2>
+<h2><b>🤖 <u>Bot Commands To Set</u> »</b></h2>
+
+<pre>
+start -  Check if I am Online 📲
+colabxr - Start Transloading Files 💥
+settings - Edit Bot Settings ⚙
+setname - Set Custom File Name 📛
+zipaswd - Set Password for Archiving 🔐
+unzipaswd - Set Password for Extracting Archives 🔓
+help - Get details about how to use Me 🧐
+</pre>
+
+ - ⚠️ NOTE: Bot will only work in private chat
+
+<h2><b>⚙️ <u>About The Credentials</u> »</b></h2>
 
 - `API_ID` » <i>Your Telegram API ID, Can Be Found [Here.](https://my.telegram.org/auth)</i>
 - `API_HASH` » <i>Your Telegram API HASH, Can Also Be Found [Here.](https://my.telegram.org/auth)</i>
@@ -6,23 +20,24 @@
 - `USER_ID` » <i>Your Own Telegram User ID, Can be Retrieved From [This Bot](https://t.me/username_to_id_bot)</i>
 - `DUMP_ID` » <i>Create a Channel / Group, Add Your Bot There, Then [Get The Chat ID](https://t.me/username_to_id_bot) of That Channel. Make Sure The ID Starts with -100</i>
 
-<h2><b>💢 <u>About BOT Modes</u> »</b></h2>
-
-- `Leech` » Uploads Files In Telegram
-- `Mirror` » Uploads Files In your Google Drive
-- `Dir-Leech` » Uploads Files To Telegram From Your Google Drive, Just Mount Your Drive And Pass The Path To Your Folder / File as The Source Link
-- `Normal` » Uploads Files as They are
-- `Zip` » Creates Zip From the Files, Then Uploads
-- `Unzip` » Extracts Archives, Then Uploads Their Contents
-- `UnDoubleZip` » Extracts Archives, Then Re-Creates a Zip File From The Contents , Then Uploads The new Zip File. This Mode is useful To Remove passwords from Archives and to Convert RAR, TAR, 7z or other formats to ZIP.
-- `Media` » Uploads Media Files ( Image, Video, Audio ) as Streamable in Telegram
-- `Document` » Uploads All Files as Document in Telegram
-- `YTDL_DOWNLOAD_MODE` » Tick this Option To Download Videos From YouTube or Other Video Sites.
-- `SOURCE_LINK` » Source Link or Path To Start Uploading Files
-- `CUSTOM_NAME` » Custom New Name of Files To Be Uploaded
-- `UNZIP_PASSWORD` » Password for Unzipping encrypted Archives
 
 <h2><b>💥 <u>Additional Tutorial</u> »</b></h2>
+
+- `Send Links To Bot` »
+
+    - For Single Link:
+
+        <pre>https://filehost.com/file.mp4</pre>
+    
+    - For Multiple Links (Bulk):
+
+        <pre>
+        https://filehost.com/file1.mp4
+        https://filehost.com/file2.mp4
+        https://filehost.com/file3.mp4</pre>
+
+        - Just Put Links in new lines, and that's it!
+
 
 - `Download Telegram Files` »
   
@@ -30,19 +45,17 @@
     - Copy Link of The Forwarded File
     - Use The Copied Link As Download Link
 
-- `Upload Directly From Drive ( Dir-Leech )`
+- `Upload Directly From Drive ( Dir-Leech )`  »
 
     - Mount Drive Using The Mount Cell
     - Expand the Folders Using File Explorer
     - Copy path of The Folder That You Want To upload
     - Use The Copied Path As The Source Link
-
-- `Upload Custom Thumbnail For Telegram Files`
   
-  - ![](https://user-images.githubusercontent.com/125879861/254616858-612cdea4-2dcd-4dde-aa52-edbcd6b522dc.png)
+- `Set Thumbnail For Telegram Files` »
 
-  - You Can Upload Custom Thumbnal Image using the file Explorer As shown Above
-  - Image Name and Type can be Anything !</p>
-  
+    - After Starting the Bot, Send an image to it. It will auto set the Thumbnail
 
+- `Multi Part Archive Extract` »
 
+    - Just Send links of all parts and select Unzip Mode. That's it. 
