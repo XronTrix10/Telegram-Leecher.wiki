@@ -2,7 +2,10 @@
 
 <pre>
 start -  Check if I am Online 📲
-colabxr - Start Transloading Files 💥
+tupload - Upload files to telegram 🏎️
+gdupload - Upload files to google drive ☁️
+drupload - Upload files from a local directory / folder 📂
+ytupload - Upload ytdl link files 🐞
 settings - Edit Bot Settings ⚙
 setname - Set Custom File Name 📛
 zipaswd - Set Password for Archiving 🔐
@@ -37,6 +40,17 @@ help - Get details about how to use Me 🧐
         https://filehost.com/file3.mp4</pre>
 
         - Just Put Links in new lines, and that's it!
+
+    - For providing passwords and custom names
+
+        <pre>
+        https://filehost.com/file1.mp4
+        https://filehost.com/file2.mp4
+        [Custom name space.mp4]
+        {Password for zipping}
+        (Password for unzip)</pre>
+
+        - They should be put after links and in same order ( if required )
 
 
 - `Download Telegram Files` »
